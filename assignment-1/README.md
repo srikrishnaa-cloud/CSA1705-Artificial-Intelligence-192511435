@@ -10,6 +10,27 @@
 
 ---
 
+## Individual Task Submissions (Tasks 1–12)
+
+Each task is organized in its own folder for individual session submission:
+
+| Task | Title | Marks | Link |
+|---|---|---|---|
+| **Task 1** | Design the Agent and the Search Algorithms | 5 | [task-01/README.md](task-01/README.md) |
+| **Task 2** | Identify the Basic Operation | 2 | [task-02/README.md](task-02/README.md) |
+| **Task 3** | Derive Time and Space Complexity Functions | 6 | [task-03/README.md](task-03/README.md) |
+| **Task 4** | Best, Average and Worst-Case Analysis | 4 | [task-04/README.md](task-04/README.md) |
+| **Task 5** | Asymptotic Analysis | 3 | [task-05/README.md](task-05/README.md) |
+| **Task 6** | Formulate the Recurrence Relation | 3 | [task-06/README.md](task-06/README.md) |
+| **Task 7** | Solve the Recurrence Relation | 4 | [task-07/README.md](task-07/README.md) |
+| **Task 8** | Implement and Test the Algorithms | 4 | [task-08/README.md](task-08/README.md) |
+| **Task 9** | Record Experimental Performance | 3 | [task-09/README.md](task-09/README.md) |
+| **Task 10** | Compare Theory with Experiments | 4 | [task-10/README.md](task-10/README.md) |
+| **Task 11** | Recommend and Defend the Final Design | 4 | [task-11/README.md](task-11/README.md) |
+| **Task 12** | Re-evaluate and Adapt the Design (Day 4) | 8 | [task-12/README.md](task-12/README.md) |
+
+---
+
 ## Repository Contents
 
 - [`src/hospital_graph.py`](src/hospital_graph.py) — Deterministic seeded hospital graph generator ($1,000 \to 1,000,000$ states) with travel-time edge weights and an isolated unreachable ward.
