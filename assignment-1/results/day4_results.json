@@ -1,0 +1,59 @@
+{
+  "seed": 42,
+  "day4": [
+    {
+      "mode": "Sensorless (Conformant)",
+      "k": 2,
+      "found": true,
+      "plan_length": 5,
+      "belief_states_generated": 85,
+      "belief_states_expanded": 44,
+      "execution_time_sec": 0.000979
+    },
+    {
+      "mode": "Local-Sensor + Belief",
+      "k": 2,
+      "found": true,
+      "plan_length": 4,
+      "belief_states_generated": 37,
+      "belief_states_expanded": 21,
+      "execution_time_sec": 0.000554
+    },
+    {
+      "mode": "Sensorless (Conformant)",
+      "k": 4,
+      "found": true,
+      "plan_length": 9,
+      "belief_states_generated": 1574,
+      "belief_states_expanded": 1017,
+      "execution_time_sec": 0.639065
+    },
+    {
+      "mode": "Local-Sensor + Belief",
+      "k": 4,
+      "found": true,
+      "plan_length": 8,
+      "belief_states_generated": 233,
+      "belief_states_expanded": 163,
+      "execution_time_sec": 0.002236
+    },
+    {
+      "mode": "Sensorless (Conformant)",
+      "k": 8,
+      "found": true,
+      "plan_length": 11,
+      "belief_states_generated": 35144,
+      "belief_states_expanded": 24275,
+      "execution_time_sec": 0.548123
+    },
+    {
+      "mode": "Local-Sensor + Belief",
+      "k": 8,
+      "found": true,
+      "plan_length": 10,
+      "belief_states_generated": 170,
+      "belief_states_expanded": 132,
+      "execution_time_sec": 0.002055
+    }
+  ]
+}
